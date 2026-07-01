@@ -1,0 +1,150 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>DynamicReport</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net452</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>11.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="DynamicReport.exe.licenses" />
+    <EmbeddedResource Include="DynamicReport.exe.licenses" LogicalName="DynamicReport.exe.licenses" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Charts.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.CodeParser.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.CodeParser.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Data.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.DataAccess.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.DataAccess.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.DataAccess.v17.1.UI">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.DataAccess.v17.1.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Diagram.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Diagram.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Office.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Office.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Pdf.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Pdf.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.PivotGrid.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Printing.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.RichEdit.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v17.1.Export">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.RichEdit.v17.1.Export.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Sparkline.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Utils.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v17.1.UI">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Utils.v17.1.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Xpo.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.Xpo.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraBars.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraCharts.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v17.1.Extensions">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraCharts.v17.1.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v17.1.UI">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraCharts.v17.1.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v17.1.Wizard">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraCharts.v17.1.Wizard.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraDiagram.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraDiagram.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraEditors.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v17.1.Core">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraGauges.v17.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v17.1.Win">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraGauges.v17.1.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraGrid.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v17.1.Design">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraGrid.v17.1.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v17.1.resources">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraGrid.v17.1.resources.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraLayout.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraNavBar.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPivotGrid.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraPivotGrid.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraPrinting.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraReports.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v17.1.Extensions">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraReports.v17.1.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraRichEdit.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraRichEdit.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraRichEdit.v17.1.Extensions">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraRichEdit.v17.1.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraTreeList.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraVerticalGrid.v17.1">
+      <HintPath>E:\Miguel Solis\CORPSOFT - Miguel Solis\DDL Softland\DevExpress DLL\DevExpress.XtraVerticalGrid.v17.1.dll</HintPath>
+    </Reference>
+    <Reference Include="Exactus.Tools.Conexion.v100">
+      <HintPath>C:\Users\CORPSOFT\Desktop\Exactus.Tools.Conexion.v100.dll</HintPath>
+    </Reference>
+    <Reference Include="Exactus.Tools.DataTypes">
+      <HintPath>..\Exactus.Tools.DataTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="Exactus.Tools.Misc">
+      <HintPath>C:\Users\CORPSOFT\Desktop\Exactus.Tools.Misc.dll</HintPath>
+    </Reference>
+    <Reference Include="GotDotNet.ApplicationBlocks.Data">
+      <HintPath>..\GotDotNet.ApplicationBlocks.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+</Project>

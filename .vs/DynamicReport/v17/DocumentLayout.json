@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Axel Perez\\DynamicReportPetronic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport\\frmconsultaventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\frmconsultaventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport\\xrdinamico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\xrdinamico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport.csproj.bak||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport.csproj.bak||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|e:\\axel perez\\dynamicreportpetronic\\dynamicreport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|E:\\Axel Perez\\DynamicReportPetronic\\dynamicreport\\frmtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\frmtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|E:\\Axel Perez\\DynamicReportPetronic\\dynamicreport\\frmconsultaventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0944B30A-8B4C-47FB-8CE9-2B031355323C}|DynamicReport.csproj|solutionrelative:dynamicreport\\frmconsultaventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 233,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmConsultaVentas.cs",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\frmConsultaVentas.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\frmConsultaVentas.cs",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\frmConsultaVentas.cs",
+              "RelativeToolTip": "DynamicReport\\frmConsultaVentas.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:01:04.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DynamicReport.csproj",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport.csproj",
+              "RelativeDocumentMoniker": "DynamicReport.csproj",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport.csproj",
+              "RelativeToolTip": "DynamicReport.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-30T22:09:01.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "xrDinamico.cs",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\xrDinamico.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\xrDinamico.cs",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\xrDinamico.cs",
+              "RelativeToolTip": "DynamicReport\\xrDinamico.cs",
+              "ViewState": "AQIAAKwBAAAAAAAAAAAAAK8BAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:22:15.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DynamicReport.csproj.bak",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport.csproj.bak",
+              "RelativeDocumentMoniker": "DynamicReport.csproj.bak",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport.csproj.bak",
+              "RelativeToolTip": "DynamicReport.csproj.bak",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-30T22:03:15.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\Program.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\Program.cs",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\Program.cs",
+              "RelativeToolTip": "DynamicReport\\Program.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAACAAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:01:29.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmTemplate.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\frmTemplate.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\frmTemplate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\DynamicReport.exe_Decompiler.com\\DynamicReport\\frmTemplate.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:01:27.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\Form1.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\Form1.cs",
+              "ToolTip": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\Form1.cs",
+              "RelativeToolTip": "DynamicReport\\Form1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:59:36.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmConsultaVentas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Axel Perez\\DynamicReportPetronic\\DynamicReport\\frmConsultaVentas.cs",
+              "RelativeDocumentMoniker": "DynamicReport\\frmConsultaVentas.cs",
+              "ToolTip": "C:\\Users\\CORPSOFT\\Downloads\\DynamicReportPetronic\\DynamicReport\\frmConsultaVentas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:00:56.068Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 218,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
